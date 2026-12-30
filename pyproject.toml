@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=65.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tv-wake-on-pc"
+version = "1.0.0"
+description = "Universal Windows software HDMI-CEC alternative: auto-discover & wake Smart TVs on PC boot and sleep resume."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+tvwake = "tvwake.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
